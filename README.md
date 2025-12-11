@@ -1,4 +1,4 @@
-# Kratos 商业智能系统(BI)
+# Go Wind BI （风行 BI）
 
 ## 什么是BI？
 
